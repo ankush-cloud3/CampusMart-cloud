@@ -153,6 +153,72 @@ Use a dedicated `DB_NAME_TEST`. The test command recreates that schema and leave
 
 The tests cover signup and recovery, listing and chat permissions, WebSocket updates, offer acceptance, last-unit booking contention, PIN verification, duplicate payment prevention, meetup proposals, availability alerts, and seller reviews.
 
-## Cloud implementation
+## Cloud implementation with Floci
 
-The next phase will expand this section with Docker and Floci setup, persistent MySQL and upload storage, and end-to-end checks for WebSockets and trades in the containerized environment. The Windows deployment and restart instructions will be documented in that phase.
+Floci emulates Google Cloud locally. A Cloud Run revision serves the React frontend and Express API from one Docker image. A separate Cloud SQL MySQL container holds the application database on a Docker volume. A Cloud Storage bucket supplies the revision's upload volume. The Windows gateway follows the ready revision's published port and provides a stable address for live WebSocket chat.
+
+| Component | Where to open it |
+| --- | --- |
+| CampusMart gateway | [127.0.0.1:4590](http://127.0.0.1:4590) |
+| Floci Cloud Run service | The `asia-south1.run.localhost.floci.io:4588` URL printed at deployment. Use port 4590 if the built-in Floci proxy rejects a WebSocket upgrade. |
+| Floci control plane | [Floci health](http://127.0.0.1:4588/health) |
+| MySQL | Port 3306 inside Docker. This is a separate database from the development server. |
+
+The deployment configures the app with environment variables. Keep the Brevo key and sender in the local `.env`. The emulator keeps its metadata and database locally. A public Google Cloud deployment and Secret Manager configuration are separate from this setup.
+
+### Install on a fresh Windows machine
+
+1. Install Docker Desktop with Linux containers enabled and Node.js 20 or later. Open PowerShell in the repository folder.
+2. Install dependencies and create your private email configuration.
+
+   ```powershell
+   npm.cmd ci
+   if (-not (Test-Path .env)) { Copy-Item .env.example .env }
+   ```
+
+   Set `EMAIL_API_KEY` and `EMAIL_SENDER` in `.env` to enable signup, password recovery, and PIN email. The Floci database uses credentials generated for the emulator. The deploy script reads and pins the MySQL public key from the Docker container for first-time connections. The local MySQL settings in `.env` apply to the development server.
+3. Start Floci. This command creates a new emulator container. If `floci-gcp` already exists, start the existing container instead so its Docker and storage configuration stays in use.
+
+   ```powershell
+   $flociData = (New-Item -ItemType Directory -Force .\floci-data).FullName
+   docker run -d --name floci-gcp -p 127.0.0.1:4588:4588 --mount "type=bind,source=$flociData,target=/app/data" --mount "type=bind,source=/var/run/docker.sock,target=/var/run/docker.sock" -e FLOCI_GCP_STORAGE_MODE=hybrid -e FLOCI_GCP_BASE_URL=http://localhost:4588 floci/floci-gcp:latest
+   ```
+
+   Wait for the health check to respond before deploying.
+
+   ```powershell
+   Invoke-RestMethod http://127.0.0.1:4588/health | Select-Object status, version
+   ```
+
+4. Build the app and deploy it. A new instance gets the sample catalog. An existing service gets a database backup and schema update before the new revision is rolled out. Use a new image tag for later revisions so Floci detects the changed template.
+
+   ```powershell
+   docker build -t campusmart:floci-v1 .
+   $env:CAMPUSMART_FLOCI_IMAGE = 'campusmart:floci-v1'
+   node scripts/floci-deploy.mjs
+   ```
+
+5. Run the gateway in a second PowerShell window and open [CampusMart](http://127.0.0.1:4590).
+
+   ```powershell
+   node scripts/floci-gateway.mjs
+   ```
+
+To resume using a stopped installation, start the existing Floci, Cloud SQL, and Cloud Run containers in Docker Desktop and start the gateway. Keep the Floci data directory and Docker volumes to preserve the deployment. The script snapshots the active upload volume before a revision replacement. Backups are stored in the ignored `work/floci-recovery/` directory.
+
+### Check Docker, Floci, and live logs
+
+```powershell
+docker ps --filter "name=floci" --format "table {{.Names}}\t{{.Image}}\t{{.Status}}\t{{.Ports}}"
+docker image ls campusmart
+Invoke-RestMethod http://127.0.0.1:4590/api/health
+docker logs --tail 40 floci-gcp
+$app = docker ps --filter "name=floci-gcp-cloudrun-campusmart" --format "{{.ID}}" | Select-Object -First 1
+docker logs --follow --tail 20 $app
+```
+
+Open a listing while following the logs to see the API requests. Press **Ctrl+C** to stop following the logs. The container keeps running. For a presentation screenshot, show the running containers, the health response, or the storefront at the Cloud Run URL. The separate local race-condition presentation setup is workstation-specific. The repository's automated tests cover the same inventory rule.
+
+### Verify the trade
+
+Use two verified BMSCE accounts in different browser profiles. Create a listing, negotiate a price in chat, book the item, confirm the meetup, verify the buyer's PIN, and complete payment. Check that both accounts see the agreed amount and that the sold listing is no longer bookable. Restart the containers, then confirm that the receipt and listing photo are still available.

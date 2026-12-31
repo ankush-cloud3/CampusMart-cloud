@@ -5,7 +5,7 @@ import { pool, withTransaction } from '../db.js';
 import { forbidden, notFound } from '../errors.js';
 import { acceptOffer, postOffer } from './reservations.js';
 import { findOrCreateConversation } from '../conversations.js';
-import { AVAILABLE_STOCK } from '../serializers.js';
+import { AVAILABLE_STOCK, availableImage } from '../serializers.js';
 import { parse } from '../validation.js';
 
 export const chatRouter = Router();
@@ -39,7 +39,7 @@ chatRouter.get('/conversations', async (req, res) => {
     WHERE c.buyer_id=? OR (c.seller_id=? AND (m.id IS NOT NULL OR EXISTS (
       SELECT 1 FROM reservations b WHERE b.product_id=c.product_id AND b.buyer_id=c.buyer_id
     ))) ORDER BY m.id DESC,c.id DESC`, [uid,uid,uid,uid,uid]);
-  res.json({ conversations: rows });
+  res.json({ conversations: rows.map(row => ({ ...row, image: availableImage(row.image) })) });
 });
 
 chatRouter.use('/conversations/:id', async (req, res, next) => {

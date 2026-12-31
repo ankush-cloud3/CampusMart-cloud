@@ -40,6 +40,7 @@ const conn = await mysql.createConnection({
   socketPath: config.db.socketPath,
   user: config.db.user,
   password: config.db.password,
+  serverPublicKey: config.db.serverPublicKey,
   multipleStatements: true,
   charset: 'utf8mb4'
 });

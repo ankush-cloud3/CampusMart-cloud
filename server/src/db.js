@@ -10,6 +10,7 @@ export function createPool(overrides = {}) {
     socketPath: db.socketPath,
     user: db.user,
     password: db.password,
+    serverPublicKey: db.serverPublicKey,
     database: db.database,
     connectionLimit: db.poolSize,
     waitForConnections: true,

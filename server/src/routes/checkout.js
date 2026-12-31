@@ -2,6 +2,7 @@ import { Router } from 'express';
 import { pool } from '../db.js';
 import { requireUser } from '../auth.js';
 import { AppError, notFound } from '../errors.js';
+import { availableImage } from '../serializers.js';
 
 export const checkoutRouter = Router();
 checkoutRouter.use(requireUser);
@@ -34,7 +35,7 @@ function groupTransactions(rows) {
       purchaseId: String(r.purchase_id),
       listingId: String(r.product_id),
       title: r.title,
-      image: r.image ?? '',
+      image: availableImage(r.image) ?? '',
       category: r.category_name,
       price: r.unit_price,
       quantity: r.quantity,

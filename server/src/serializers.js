@@ -1,5 +1,14 @@
+import { existsSync } from 'node:fs';
+import path from 'node:path';
+import { config } from './config.js';
 import { collegeById } from './colleges.js';
 import { parseJson } from './db.js';
+
+export function availableImage(url) {
+  if (!url?.startsWith('/uploads/')) return url ?? null;
+  const filename = path.posix.basename(url);
+  return url === '/uploads/' + filename && existsSync(path.join(config.uploadDir, filename)) ? url : null;
+}
 
 export const toUser = (u) => ({
   id: String(u.user_id),
@@ -73,6 +82,9 @@ export async function withImages(conn, rows) {
   const ids = rows.map((r) => r.product_id);
   const [imgs] = await conn.query('SELECT product_id, image_url FROM product_images WHERE product_id IN (?) ORDER BY product_id, position', [ids]);
   const map = new Map();
-  for (const i of imgs) (map.get(i.product_id) ?? map.set(i.product_id, []).get(i.product_id)).push(i.image_url);
+  for (const i of imgs) {
+    const url = availableImage(i.image_url);
+    if (url) (map.get(i.product_id) ?? map.set(i.product_id, []).get(i.product_id)).push(url);
+  }
   return rows.map((r) => ({ ...r, images: map.get(r.product_id) ?? [] }));
 }

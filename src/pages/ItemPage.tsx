@@ -67,7 +67,11 @@ export function ItemPage() {
       <div className="mt-6 grid gap-12 lg:grid-cols-[1fr_1fr] lg:gap-16">
         <div className="lg:sticky lg:top-28 h-fit">
           <div className="relative aspect-[5/4] overflow-hidden rounded-3xl bg-cream">
-            <img src={listing.images[photoIdx] ?? imageFor(listing)} alt={listing.title} className="h-full w-full object-cover" />
+            {imageFor(listing) ? (
+              <img src={listing.images[photoIdx] ?? imageFor(listing)} alt={listing.title} className="h-full w-full object-cover" />
+            ) : (
+              <div role="img" aria-label="No listing photo" className="grid h-full place-items-center font-display text-5xl text-forest/30">{listing.title[0]}</div>
+            )}
             {!available && <div className="absolute inset-0 grid place-items-center bg-ink/60 font-display text-4xl text-cream">{listing.status === 'Reserved' ? 'Booked' : listing.status}</div>}
           </div>
           {listing.images.length > 1 && (

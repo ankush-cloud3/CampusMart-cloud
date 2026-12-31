@@ -10,6 +10,7 @@ import { acceptMeetup, proposeMeetup } from './meetups.js';
 import { recordAvailable } from './availability.js';
 import { saveSellerReview } from './reviews.js';
 import { parse } from '../validation.js';
+import { availableImage } from '../serializers.js';
 
 export const reservationsRouter = Router();
 reservationsRouter.use(requireUser);
@@ -45,7 +46,7 @@ function present(r) {
     buyerId: r.buyer_id, sellerId: r.seller_id, pickupSpot: r.pickup_spot,
     expiresAt: new Date(Number(r.deadline)).toISOString(), status: r.current_state,
     buyerName: r.buyer_name, sellerName: r.seller_name, receiptId: r.txn_id, pinVerified: Boolean(r.verified_at),
-    conversationId: r.conversation_id, image: r.image,
+    conversationId: r.conversation_id, image: availableImage(r.image),
     review: r.review_rating == null ? null : { rating:r.review_rating, comment:r.review_comment },
     meetupProposal: r.proposal_id ? { id:r.proposal_id, proposedBy:r.proposal_by, scheduledAt:new Date(Number(r.proposal_at)).toISOString(), pickupSpot:r.proposal_spot } : null,
     meetup: r.meetup_id ? { id:r.meetup_id, proposedBy:r.meetup_by, scheduledAt:new Date(Number(r.meetup_at)).toISOString(), pickupSpot:r.meetup_spot } : null

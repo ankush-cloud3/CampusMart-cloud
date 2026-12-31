@@ -25,6 +25,7 @@ export const config = {
     user: env.DB_USER || 'root',
     // The password comes from the environment only. On Cloud Run, map it from Secret Manager.
     password: env.DB_PASSWORD ?? '',
+    serverPublicKey: env.DB_SERVER_PUBLIC_KEY ? Buffer.from(env.DB_SERVER_PUBLIC_KEY, 'base64').toString('utf8') : undefined,
     // Tests always run on their own database, so they can never touch your dev data.
     database: isTest ? env.DB_NAME_TEST || 'campusmart_test' : env.DB_NAME || 'campusmart',
     poolSize: int(env.DB_POOL_SIZE, 10)
