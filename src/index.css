@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* Muted earth palette: sand surfaces, sage and deep pine, one clay accent. Nothing is white. */
+@theme {
+  --color-cream: #D9CFB8;      /* page background: warm sand */
+  --color-paper: #E6DEC9;      /* cards and panels: light oat */
+  --color-forest: #34574A;     /* primary: muted pine */
+  --color-forest-deep: #1F3A30;/* bands and footers */
+  --color-ink: #25231E;
+  --color-muted: #5E5747;
+  --color-tan: #CBBF9F;
+  --color-mintchip: #B9C7AE;   /* sage chips */
+  --color-line: #BDB295;
+  --color-orange: #A25C38;     /* clay accent, kept quiet */
+
+  --font-display: 'Newsreader', Georgia, serif;
+  --font-sans: 'Instrument Sans', system-ui, -apple-system, sans-serif;
+
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-spin-slow: spin-slow 28s linear infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-12px); }
+  }
+  @keyframes spin-slow {
+    to { transform: rotate(360deg); }
+  }
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  ::selection { background: var(--color-forest); color: var(--color-paper); }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { scrollbar-width: none; }
+  .hero-frame { border-radius: 260px; }
+  /* Gentle curved edge used between the cream page and the green band. */
+  .wave-top { clip-path: ellipse(75% 100% at 50% 100%); }
+}
+
+/* The sign-in page keeps its original look: original palette and fonts, untouched by the theme above. */
+.login-original {
+  --color-cream: #F3ECDD;
+  --color-paper: #FBF7EE;
+  --color-forest: #1F5B46;
+  --color-forest-deep: #15402F;
+  --color-ink: #22201C;
+  --color-muted: #6E675B;
+  --color-tan: #E9DCC2;
+  --color-mintchip: #D5E6D6;
+  --color-line: #DDD3BF;
+  --color-orange: #E07A2F;
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+}
