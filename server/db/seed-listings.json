@@ -1,0 +1,2294 @@
+[
+  {
+    "id": "list_001",
+    "title": "Casio fx-991CW ClassWiz Scientific Calculator",
+    "description": "Used for 2 semesters in Engineering Maths & Signals. Mint condition with slip-on hard case and full battery.",
+    "price": 1000,
+    "originalPrice": 1595,
+    "category": "Electronics",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "bmsce",
+    "collegeName": "BMS College of Engineering",
+    "campusPickupSpot": "Main Canteen Ground Floor",
+    "seller": {
+      "id": "usr_bmsce_01",
+      "name": "Ananya Rao",
+      "collegeId": "bmsce",
+      "collegeName": "BMSCE",
+      "branch": "CSE 5th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Basavanagudi PG"
+    },
+    "images": [
+      "/images/casio.jpg",
+      "/images/textbook.jpg"
+    ],
+    "quantity": 5,
+    "specs": {
+      "Model": "fx-991CW ClassWiz",
+      "Functions": "540+ functions",
+      "Power": "Solar + Battery"
+    },
+    "tags": [
+      "calculator",
+      "casio",
+      "maths",
+      "exam-approved"
+    ],
+    "postedAt": "2 hours ago"
+  },
+  {
+    "id": "list_002",
+    "title": "Hero Sprint Pro 26T 21-Speed Gear Bicycle with Lock",
+    "description": "Smooth Shimano 3x7 gear shifting. Great for commuting between hostel, main gate, and lab blocks. Includes cable lock and bell.",
+    "price": 3850,
+    "originalPrice": 9499,
+    "category": "Cycles & Commute",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "bmsce",
+    "collegeName": "BMS College of Engineering",
+    "campusPickupSpot": "Bull Temple Road Gate",
+    "seller": {
+      "id": "usr_bmsce_02",
+      "name": "Rohan Kulkarni",
+      "collegeId": "bmsce",
+      "collegeName": "BMSCE",
+      "branch": "ECE 6th Sem",
+      "isVerified": true,
+      "hostelOrArea": "BMS Hostel Block 1"
+    },
+    "images": [
+      "/images/bicycle.jpg"
+    ],
+    "quantity": 1,
+    "specs": {
+      "Gears": "21 Speed Shimano",
+      "Brakes": "Front & Rear Disc",
+      "Frame": "Alloy Steel 18\""
+    },
+    "tags": [
+      "cycle",
+      "bicycle",
+      "gear cycle",
+      "commute"
+    ],
+    "postedAt": "5 hours ago"
+  },
+  {
+    "id": "list_003",
+    "title": "Higher Engineering Mathematics by B.S. Grewal (44th Ed)",
+    "description": "Clean pages, no highlights or pen marks. Tight binding. Essential for M1, M2, and M3 exams.",
+    "price": 380,
+    "originalPrice": 850,
+    "category": "Textbooks",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "bmsce",
+    "collegeName": "BMS College of Engineering",
+    "campusPickupSpot": "Platinum Block Foyer",
+    "seller": {
+      "id": "usr_bmsce_03",
+      "name": "Meghana Shetty",
+      "collegeId": "bmsce",
+      "collegeName": "BMSCE",
+      "branch": "ISE 4th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Hanumanthanagar"
+    },
+    "images": [
+      "/images/textbook.jpg"
+    ],
+    "quantity": 8,
+    "specs": {
+      "Author": "Dr. B.S. Grewal",
+      "Edition": "44th Edition",
+      "Publisher": "Khanna Publishers"
+    },
+    "tags": [
+      "vtu",
+      "maths",
+      "grewal",
+      "textbook"
+    ],
+    "postedAt": "1 day ago"
+  },
+  {
+    "id": "list_004",
+    "title": "Sleepwell 4-Inch Single Bed Hostel Foam Mattress",
+    "description": "Standard hostel cot size (72x36 inches) with zip-washable cover. Used for 1 year, clean and firm.",
+    "price": 1250,
+    "originalPrice": 3800,
+    "category": "Hostel Essentials",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "bmsce",
+    "collegeName": "BMS College of Engineering",
+    "campusPickupSpot": "Main Canteen Ground Floor",
+    "seller": {
+      "id": "usr_bmsce_04",
+      "name": "Karthik Gowda",
+      "collegeId": "bmsce",
+      "collegeName": "BMSCE",
+      "branch": "Mech 8th Sem",
+      "isVerified": true,
+      "hostelOrArea": "National Hostel"
+    },
+    "images": [
+      "/images/mattress.jpg"
+    ],
+    "quantity": 3,
+    "specs": {
+      "Dimensions": "72 x 36 x 4 in",
+      "Material": "High Resilience Foam",
+      "Cover": "Washable zip cover"
+    },
+    "tags": [
+      "mattress",
+      "hostel",
+      "bedding"
+    ],
+    "postedAt": "1 day ago"
+  },
+  {
+    "id": "list_005",
+    "title": "Sony WH-1000XM4 Wireless Noise Cancelling Headphones",
+    "description": "Great for studying in noisy hostel mess or library. 30hr battery life, comes with hard carry case and aux cable.",
+    "price": 13550,
+    "originalPrice": 24990,
+    "category": "Audio & Gadgets",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "bmsce",
+    "collegeName": "BMS College of Engineering",
+    "campusPickupSpot": "Bull Temple Road Gate",
+    "seller": {
+      "id": "usr_bmsce_05",
+      "name": "Sneha Nair",
+      "collegeId": "bmsce",
+      "collegeName": "BMSCE",
+      "branch": "AI & ML 3rd Sem",
+      "isVerified": true,
+      "hostelOrArea": "Bull Temple Road"
+    },
+    "images": [
+      "/images/headphones.jpg"
+    ],
+    "quantity": 2,
+    "specs": {
+      "ANC": "Dual Noise Sensor",
+      "Battery": "Up to 30 Hours",
+      "Multipoint": "2 devices"
+    },
+    "tags": [
+      "headphones",
+      "sony",
+      "anc",
+      "audio"
+    ],
+    "postedAt": "3 hours ago"
+  },
+  {
+    "id": "list_006",
+    "title": "Pure Cotton Lab Coat (Size L) + Safety Goggles",
+    "description": "Thick white 100% cotton lab coat for Chemistry and Workshop labs. Freshly laundered, includes UV safety goggles.",
+    "price": 250,
+    "originalPrice": 650,
+    "category": "Lab & Drafting",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "bmsce",
+    "collegeName": "BMS College of Engineering",
+    "campusPickupSpot": "Platinum Block Foyer",
+    "seller": {
+      "id": "usr_bmsce_01",
+      "name": "Ananya Rao",
+      "collegeId": "bmsce",
+      "collegeName": "BMSCE",
+      "branch": "CSE 5th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Basavanagudi PG"
+    },
+    "images": [
+      "/images/labcoat.jpg"
+    ],
+    "quantity": 10,
+    "specs": {
+      "Size": "Large (38-40)",
+      "Material": "100% Cotton",
+      "Includes": "Safety goggles"
+    },
+    "tags": [
+      "lab coat",
+      "chemistry",
+      "goggles",
+      "first year"
+    ],
+    "postedAt": "2 days ago"
+  },
+  {
+    "id": "list_007",
+    "title": "Arduino Uno R3 Ultimate Starter Kit (30+ Sensors)",
+    "description": "Complete kit for IoT and Embedded Systems lab. Includes Arduino Uno board, ultrasonic sensor, servo, 16x2 LCD, breadboard, and jumpers.",
+    "price": 1150,
+    "originalPrice": 2450,
+    "category": "Electronics",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "bmsce",
+    "collegeName": "BMS College of Engineering",
+    "campusPickupSpot": "Main Canteen Ground Floor",
+    "seller": {
+      "id": "usr_bmsce_02",
+      "name": "Rohan Kulkarni",
+      "collegeId": "bmsce",
+      "collegeName": "BMSCE",
+      "branch": "ECE 6th Sem",
+      "isVerified": true,
+      "hostelOrArea": "BMS Hostel Block 1"
+    },
+    "images": [
+      "/images/arduino.jpg"
+    ],
+    "quantity": 6,
+    "specs": {
+      "Board": "ATmega328P",
+      "Contents": "30+ sensors + breadboard",
+      "IDE": "Arduino IDE"
+    },
+    "tags": [
+      "arduino",
+      "iot",
+      "sensors",
+      "electronics"
+    ],
+    "postedAt": "6 hours ago"
+  },
+  {
+    "id": "list_008",
+    "title": "Lenovo ThinkPad T480 (16GB RAM, 512GB NVMe SSD, i5)",
+    "description": "Upgraded to 16GB RAM and 512GB SSD. Great for VS Code, Docker, and Linux. Battery lasts 7 hours, includes 65W Type-C charger.",
+    "price": 21550,
+    "originalPrice": 48000,
+    "category": "Electronics",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "bmsce",
+    "collegeName": "BMS College of Engineering",
+    "campusPickupSpot": "Bull Temple Road Gate",
+    "seller": {
+      "id": "usr_bmsce_03",
+      "name": "Meghana Shetty",
+      "collegeId": "bmsce",
+      "collegeName": "BMSCE",
+      "branch": "ISE 4th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Hanumanthanagar"
+    },
+    "images": [
+      "/images/thinkpad.jpg",
+      "/images/macbook.jpg"
+    ],
+    "quantity": 1,
+    "specs": {
+      "RAM": "16GB DDR4",
+      "Storage": "512GB NVMe SSD",
+      "CPU": "Intel Core i5-8350U"
+    },
+    "tags": [
+      "laptop",
+      "thinkpad",
+      "coding",
+      "linux"
+    ],
+    "postedAt": "4 hours ago"
+  },
+  {
+    "id": "list_009",
+    "title": "Apple MacBook Air M1 (8GB RAM, 256GB SSD) - Space Grey",
+    "description": "Battery health 89%, zero scratches on screen. Used for CS assignments and web dev. Includes original 30W charger.",
+    "price": 43050,
+    "originalPrice": 79900,
+    "category": "Electronics",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "bmsce",
+    "collegeName": "BMS College of Engineering",
+    "campusPickupSpot": "Platinum Block Foyer",
+    "seller": {
+      "id": "usr_bmsce_04",
+      "name": "Karthik Gowda",
+      "collegeId": "bmsce",
+      "collegeName": "BMSCE",
+      "branch": "Mech 8th Sem",
+      "isVerified": true,
+      "hostelOrArea": "National Hostel"
+    },
+    "images": [
+      "/images/macbook.jpg"
+    ],
+    "quantity": 1,
+    "specs": {
+      "Chip": "Apple M1",
+      "RAM": "8GB Unified",
+      "Storage": "256GB SSD"
+    },
+    "tags": [
+      "macbook",
+      "apple",
+      "m1",
+      "laptop"
+    ],
+    "postedAt": "8 hours ago"
+  },
+  {
+    "id": "list_010",
+    "title": "Engineering Graphics Mini Drafter + Drawing Sheet Container",
+    "description": "Steel-arm mini drafter with clamp, scale, and waterproof expandable sheet holder. Ready for CAED/EG practicals.",
+    "price": 420,
+    "originalPrice": 1100,
+    "category": "Lab & Drafting",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "bmsce",
+    "collegeName": "BMS College of Engineering",
+    "campusPickupSpot": "Main Canteen Ground Floor",
+    "seller": {
+      "id": "usr_bmsce_05",
+      "name": "Sneha Nair",
+      "collegeId": "bmsce",
+      "collegeName": "BMSCE",
+      "branch": "AI & ML 3rd Sem",
+      "isVerified": true,
+      "hostelOrArea": "Bull Temple Road"
+    },
+    "images": [
+      "/images/labcoat.jpg",
+      "/images/textbook.jpg"
+    ],
+    "quantity": 5,
+    "specs": {
+      "Type": "Steel Arm Drafter",
+      "Holder": "Waterproof Tube",
+      "Condition": "Smooth clamp"
+    },
+    "tags": [
+      "drafter",
+      "caed",
+      "drawing",
+      "lab"
+    ],
+    "postedAt": "12 hours ago"
+  },
+  {
+    "id": "list_011",
+    "title": "Casio fx-991CW ClassWiz Scientific Calculator",
+    "description": "Used for 2 semesters in Engineering Maths & Signals. Mint condition with slip-on hard case and full battery.",
+    "price": 990,
+    "originalPrice": 1595,
+    "category": "Electronics",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "rvce",
+    "collegeName": "RV College of Engineering",
+    "campusPickupSpot": "Cauvery Hostel Gate 2",
+    "seller": {
+      "id": "usr_rvce_01",
+      "name": "Rohan Deshmukh",
+      "collegeId": "rvce",
+      "collegeName": "RVCE",
+      "branch": "ECE 6th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Cauvery Hostel Block A"
+    },
+    "images": [
+      "/images/casio.jpg",
+      "/images/textbook.jpg"
+    ],
+    "quantity": 5,
+    "specs": {
+      "Model": "fx-991CW ClassWiz",
+      "Functions": "540+ functions",
+      "Power": "Solar + Battery"
+    },
+    "tags": [
+      "calculator",
+      "casio",
+      "maths",
+      "exam-approved"
+    ],
+    "postedAt": "2 hours ago"
+  },
+  {
+    "id": "list_012",
+    "title": "Hero Sprint Pro 26T 21-Speed Gear Bicycle with Lock",
+    "description": "Smooth Shimano 3x7 gear shifting. Great for commuting between hostel, main gate, and lab blocks. Includes cable lock and bell.",
+    "price": 3840,
+    "originalPrice": 9499,
+    "category": "Cycles & Commute",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "rvce",
+    "collegeName": "RV College of Engineering",
+    "campusPickupSpot": "Near Food Court & Canteen",
+    "seller": {
+      "id": "usr_rvce_02",
+      "name": "Pooja Hegde",
+      "collegeId": "rvce",
+      "collegeName": "RVCE",
+      "branch": "Mechanical 8th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Krishna Hostel"
+    },
+    "images": [
+      "/images/bicycle.jpg"
+    ],
+    "quantity": 1,
+    "specs": {
+      "Gears": "21 Speed Shimano",
+      "Brakes": "Front & Rear Disc",
+      "Frame": "Alloy Steel 18\""
+    },
+    "tags": [
+      "cycle",
+      "bicycle",
+      "gear cycle",
+      "commute"
+    ],
+    "postedAt": "5 hours ago"
+  },
+  {
+    "id": "list_013",
+    "title": "Higher Engineering Mathematics by B.S. Grewal (44th Ed)",
+    "description": "Clean pages, no highlights or pen marks. Tight binding. Essential for M1, M2, and M3 exams.",
+    "price": 380,
+    "originalPrice": 850,
+    "category": "Textbooks",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "rvce",
+    "collegeName": "RV College of Engineering",
+    "campusPickupSpot": "Mechanical Dept Portico",
+    "seller": {
+      "id": "usr_rvce_03",
+      "name": "Karthik Nair",
+      "collegeId": "rvce",
+      "collegeName": "RVCE",
+      "branch": "CSE 4th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Day Scholar (Kengeri)"
+    },
+    "images": [
+      "/images/textbook.jpg"
+    ],
+    "quantity": 8,
+    "specs": {
+      "Author": "Dr. B.S. Grewal",
+      "Edition": "44th Edition",
+      "Publisher": "Khanna Publishers"
+    },
+    "tags": [
+      "vtu",
+      "maths",
+      "grewal",
+      "textbook"
+    ],
+    "postedAt": "1 day ago"
+  },
+  {
+    "id": "list_014",
+    "title": "Sleepwell 4-Inch Single Bed Hostel Foam Mattress",
+    "description": "Standard hostel cot size (72x36 inches) with zip-washable cover. Used for 1 year, clean and firm.",
+    "price": 1240,
+    "originalPrice": 3800,
+    "category": "Hostel Essentials",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "rvce",
+    "collegeName": "RV College of Engineering",
+    "campusPickupSpot": "Central Library Lawns",
+    "seller": {
+      "id": "usr_rvce_04",
+      "name": "Nikhil Bharadwaj",
+      "collegeId": "rvce",
+      "collegeName": "RVCE",
+      "branch": "AI & DS 7th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Cauvery Hostel Block B"
+    },
+    "images": [
+      "/images/mattress.jpg"
+    ],
+    "quantity": 3,
+    "specs": {
+      "Dimensions": "72 x 36 x 4 in",
+      "Material": "High Resilience Foam",
+      "Cover": "Washable zip cover"
+    },
+    "tags": [
+      "mattress",
+      "hostel",
+      "bedding"
+    ],
+    "postedAt": "1 day ago"
+  },
+  {
+    "id": "list_015",
+    "title": "Sony WH-1000XM4 Wireless Noise Cancelling Headphones",
+    "description": "Great for studying in noisy hostel mess or library. 30hr battery life, comes with hard carry case and aux cable.",
+    "price": 13540,
+    "originalPrice": 24990,
+    "category": "Audio & Gadgets",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "rvce",
+    "collegeName": "RV College of Engineering",
+    "campusPickupSpot": "Main Gate / Mysore Road Arch",
+    "seller": {
+      "id": "usr_rvce_05",
+      "name": "Shreya Patel",
+      "collegeId": "rvce",
+      "collegeName": "RVCE",
+      "branch": "Biotech 4th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Ganga Hostel"
+    },
+    "images": [
+      "/images/headphones.jpg"
+    ],
+    "quantity": 2,
+    "specs": {
+      "ANC": "Dual Noise Sensor",
+      "Battery": "Up to 30 Hours",
+      "Multipoint": "2 devices"
+    },
+    "tags": [
+      "headphones",
+      "sony",
+      "anc",
+      "audio"
+    ],
+    "postedAt": "3 hours ago"
+  },
+  {
+    "id": "list_016",
+    "title": "Pure Cotton Lab Coat (Size L) + Safety Goggles",
+    "description": "Thick white 100% cotton lab coat for Chemistry and Workshop labs. Freshly laundered, includes UV safety goggles.",
+    "price": 250,
+    "originalPrice": 650,
+    "category": "Lab & Drafting",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "rvce",
+    "collegeName": "RV College of Engineering",
+    "campusPickupSpot": "Sports Complex Pavillion",
+    "seller": {
+      "id": "usr_rvce_01",
+      "name": "Rohan Deshmukh",
+      "collegeId": "rvce",
+      "collegeName": "RVCE",
+      "branch": "ECE 6th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Cauvery Hostel Block A"
+    },
+    "images": [
+      "/images/labcoat.jpg"
+    ],
+    "quantity": 10,
+    "specs": {
+      "Size": "Large (38-40)",
+      "Material": "100% Cotton",
+      "Includes": "Safety goggles"
+    },
+    "tags": [
+      "lab coat",
+      "chemistry",
+      "goggles",
+      "first year"
+    ],
+    "postedAt": "2 days ago"
+  },
+  {
+    "id": "list_017",
+    "title": "Arduino Uno R3 Ultimate Starter Kit (30+ Sensors)",
+    "description": "Complete kit for IoT and Embedded Systems lab. Includes Arduino Uno board, ultrasonic sensor, servo, 16x2 LCD, breadboard, and jumpers.",
+    "price": 1140,
+    "originalPrice": 2450,
+    "category": "Electronics",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "rvce",
+    "collegeName": "RV College of Engineering",
+    "campusPickupSpot": "Cauvery Hostel Gate 2",
+    "seller": {
+      "id": "usr_rvce_02",
+      "name": "Pooja Hegde",
+      "collegeId": "rvce",
+      "collegeName": "RVCE",
+      "branch": "Mechanical 8th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Krishna Hostel"
+    },
+    "images": [
+      "/images/arduino.jpg"
+    ],
+    "quantity": 6,
+    "specs": {
+      "Board": "ATmega328P",
+      "Contents": "30+ sensors + breadboard",
+      "IDE": "Arduino IDE"
+    },
+    "tags": [
+      "arduino",
+      "iot",
+      "sensors",
+      "electronics"
+    ],
+    "postedAt": "6 hours ago"
+  },
+  {
+    "id": "list_018",
+    "title": "Lenovo ThinkPad T480 (16GB RAM, 512GB NVMe SSD, i5)",
+    "description": "Upgraded to 16GB RAM and 512GB SSD. Great for VS Code, Docker, and Linux. Battery lasts 7 hours, includes 65W Type-C charger.",
+    "price": 21540,
+    "originalPrice": 48000,
+    "category": "Electronics",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "rvce",
+    "collegeName": "RV College of Engineering",
+    "campusPickupSpot": "Near Food Court & Canteen",
+    "seller": {
+      "id": "usr_rvce_03",
+      "name": "Karthik Nair",
+      "collegeId": "rvce",
+      "collegeName": "RVCE",
+      "branch": "CSE 4th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Day Scholar (Kengeri)"
+    },
+    "images": [
+      "/images/thinkpad.jpg",
+      "/images/macbook.jpg"
+    ],
+    "quantity": 1,
+    "specs": {
+      "RAM": "16GB DDR4",
+      "Storage": "512GB NVMe SSD",
+      "CPU": "Intel Core i5-8350U"
+    },
+    "tags": [
+      "laptop",
+      "thinkpad",
+      "coding",
+      "linux"
+    ],
+    "postedAt": "4 hours ago"
+  },
+  {
+    "id": "list_019",
+    "title": "Apple MacBook Air M1 (8GB RAM, 256GB SSD) - Space Grey",
+    "description": "Battery health 89%, zero scratches on screen. Used for CS assignments and web dev. Includes original 30W charger.",
+    "price": 43040,
+    "originalPrice": 79900,
+    "category": "Electronics",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "rvce",
+    "collegeName": "RV College of Engineering",
+    "campusPickupSpot": "Mechanical Dept Portico",
+    "seller": {
+      "id": "usr_rvce_04",
+      "name": "Nikhil Bharadwaj",
+      "collegeId": "rvce",
+      "collegeName": "RVCE",
+      "branch": "AI & DS 7th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Cauvery Hostel Block B"
+    },
+    "images": [
+      "/images/macbook.jpg"
+    ],
+    "quantity": 1,
+    "specs": {
+      "Chip": "Apple M1",
+      "RAM": "8GB Unified",
+      "Storage": "256GB SSD"
+    },
+    "tags": [
+      "macbook",
+      "apple",
+      "m1",
+      "laptop"
+    ],
+    "postedAt": "8 hours ago"
+  },
+  {
+    "id": "list_020",
+    "title": "Engineering Graphics Mini Drafter + Drawing Sheet Container",
+    "description": "Steel-arm mini drafter with clamp, scale, and waterproof expandable sheet holder. Ready for CAED/EG practicals.",
+    "price": 420,
+    "originalPrice": 1100,
+    "category": "Lab & Drafting",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "rvce",
+    "collegeName": "RV College of Engineering",
+    "campusPickupSpot": "Central Library Lawns",
+    "seller": {
+      "id": "usr_rvce_05",
+      "name": "Shreya Patel",
+      "collegeId": "rvce",
+      "collegeName": "RVCE",
+      "branch": "Biotech 4th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Ganga Hostel"
+    },
+    "images": [
+      "/images/labcoat.jpg",
+      "/images/textbook.jpg"
+    ],
+    "quantity": 5,
+    "specs": {
+      "Type": "Steel Arm Drafter",
+      "Holder": "Waterproof Tube",
+      "Condition": "Smooth clamp"
+    },
+    "tags": [
+      "drafter",
+      "caed",
+      "drawing",
+      "lab"
+    ],
+    "postedAt": "12 hours ago"
+  },
+  {
+    "id": "list_021",
+    "title": "Casio fx-991CW ClassWiz Scientific Calculator",
+    "description": "Used for 2 semesters in Engineering Maths & Signals. Mint condition with slip-on hard case and full battery.",
+    "price": 1000,
+    "originalPrice": 1595,
+    "category": "Electronics",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "msrit",
+    "collegeName": "Ramaiah Institute of Technology",
+    "campusPickupSpot": "Freshers Block Courtyard",
+    "seller": {
+      "id": "usr_msrit_01",
+      "name": "Divya S.",
+      "collegeId": "msrit",
+      "collegeName": "MSRIT",
+      "branch": "Civil Engg 4th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Mathikere"
+    },
+    "images": [
+      "/images/casio.jpg",
+      "/images/textbook.jpg"
+    ],
+    "quantity": 5,
+    "specs": {
+      "Model": "fx-991CW ClassWiz",
+      "Functions": "540+ functions",
+      "Power": "Solar + Battery"
+    },
+    "tags": [
+      "calculator",
+      "casio",
+      "maths",
+      "exam-approved"
+    ],
+    "postedAt": "2 hours ago"
+  },
+  {
+    "id": "list_022",
+    "title": "Hero Sprint Pro 26T 21-Speed Gear Bicycle with Lock",
+    "description": "Smooth Shimano 3x7 gear shifting. Great for commuting between hostel, main gate, and lab blocks. Includes cable lock and bell.",
+    "price": 3850,
+    "originalPrice": 9499,
+    "category": "Cycles & Commute",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "msrit",
+    "collegeName": "Ramaiah Institute of Technology",
+    "campusPickupSpot": "Apex Block Canteen",
+    "seller": {
+      "id": "usr_msrit_02",
+      "name": "Rohit Das",
+      "collegeId": "msrit",
+      "collegeName": "MSRIT",
+      "branch": "CSE 7th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Aryabhatta Hostel"
+    },
+    "images": [
+      "/images/bicycle.jpg"
+    ],
+    "quantity": 1,
+    "specs": {
+      "Gears": "21 Speed Shimano",
+      "Brakes": "Front & Rear Disc",
+      "Frame": "Alloy Steel 18\""
+    },
+    "tags": [
+      "cycle",
+      "bicycle",
+      "gear cycle",
+      "commute"
+    ],
+    "postedAt": "5 hours ago"
+  },
+  {
+    "id": "list_023",
+    "title": "Higher Engineering Mathematics by B.S. Grewal (44th Ed)",
+    "description": "Clean pages, no highlights or pen marks. Tight binding. Essential for M1, M2, and M3 exams.",
+    "price": 380,
+    "originalPrice": 850,
+    "category": "Textbooks",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "msrit",
+    "collegeName": "Ramaiah Institute of Technology",
+    "campusPickupSpot": "Gate 4 (Gymkhana)",
+    "seller": {
+      "id": "usr_msrit_03",
+      "name": "Shalini K.",
+      "collegeId": "msrit",
+      "collegeName": "MSRIT",
+      "branch": "ECE 6th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Freshers Block Hostel"
+    },
+    "images": [
+      "/images/textbook.jpg"
+    ],
+    "quantity": 8,
+    "specs": {
+      "Author": "Dr. B.S. Grewal",
+      "Edition": "44th Edition",
+      "Publisher": "Khanna Publishers"
+    },
+    "tags": [
+      "vtu",
+      "maths",
+      "grewal",
+      "textbook"
+    ],
+    "postedAt": "1 day ago"
+  },
+  {
+    "id": "list_024",
+    "title": "Sleepwell 4-Inch Single Bed Hostel Foam Mattress",
+    "description": "Standard hostel cot size (72x36 inches) with zip-washable cover. Used for 1 year, clean and firm.",
+    "price": 1250,
+    "originalPrice": 3800,
+    "category": "Hostel Essentials",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "msrit",
+    "collegeName": "Ramaiah Institute of Technology",
+    "campusPickupSpot": "Freshers Block Courtyard",
+    "seller": {
+      "id": "usr_msrit_04",
+      "name": "Varun Bhat",
+      "collegeId": "msrit",
+      "collegeName": "MSRIT",
+      "branch": "ISE 5th Sem",
+      "isVerified": true,
+      "hostelOrArea": "BEL Road"
+    },
+    "images": [
+      "/images/mattress.jpg"
+    ],
+    "quantity": 3,
+    "specs": {
+      "Dimensions": "72 x 36 x 4 in",
+      "Material": "High Resilience Foam",
+      "Cover": "Washable zip cover"
+    },
+    "tags": [
+      "mattress",
+      "hostel",
+      "bedding"
+    ],
+    "postedAt": "1 day ago"
+  },
+  {
+    "id": "list_025",
+    "title": "Sony WH-1000XM4 Wireless Noise Cancelling Headphones",
+    "description": "Great for studying in noisy hostel mess or library. 30hr battery life, comes with hard carry case and aux cable.",
+    "price": 13550,
+    "originalPrice": 24990,
+    "category": "Audio & Gadgets",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "msrit",
+    "collegeName": "Ramaiah Institute of Technology",
+    "campusPickupSpot": "Apex Block Canteen",
+    "seller": {
+      "id": "usr_msrit_05",
+      "name": "Aditi Menon",
+      "collegeId": "msrit",
+      "collegeName": "MSRIT",
+      "branch": "EEE 3rd Sem",
+      "isVerified": true,
+      "hostelOrArea": "MSRIT Girls Hostel"
+    },
+    "images": [
+      "/images/headphones.jpg"
+    ],
+    "quantity": 2,
+    "specs": {
+      "ANC": "Dual Noise Sensor",
+      "Battery": "Up to 30 Hours",
+      "Multipoint": "2 devices"
+    },
+    "tags": [
+      "headphones",
+      "sony",
+      "anc",
+      "audio"
+    ],
+    "postedAt": "3 hours ago"
+  },
+  {
+    "id": "list_026",
+    "title": "Pure Cotton Lab Coat (Size L) + Safety Goggles",
+    "description": "Thick white 100% cotton lab coat for Chemistry and Workshop labs. Freshly laundered, includes UV safety goggles.",
+    "price": 250,
+    "originalPrice": 650,
+    "category": "Lab & Drafting",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "msrit",
+    "collegeName": "Ramaiah Institute of Technology",
+    "campusPickupSpot": "Gate 4 (Gymkhana)",
+    "seller": {
+      "id": "usr_msrit_01",
+      "name": "Divya S.",
+      "collegeId": "msrit",
+      "collegeName": "MSRIT",
+      "branch": "Civil Engg 4th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Mathikere"
+    },
+    "images": [
+      "/images/labcoat.jpg"
+    ],
+    "quantity": 10,
+    "specs": {
+      "Size": "Large (38-40)",
+      "Material": "100% Cotton",
+      "Includes": "Safety goggles"
+    },
+    "tags": [
+      "lab coat",
+      "chemistry",
+      "goggles",
+      "first year"
+    ],
+    "postedAt": "2 days ago"
+  },
+  {
+    "id": "list_027",
+    "title": "Arduino Uno R3 Ultimate Starter Kit (30+ Sensors)",
+    "description": "Complete kit for IoT and Embedded Systems lab. Includes Arduino Uno board, ultrasonic sensor, servo, 16x2 LCD, breadboard, and jumpers.",
+    "price": 1150,
+    "originalPrice": 2450,
+    "category": "Electronics",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "msrit",
+    "collegeName": "Ramaiah Institute of Technology",
+    "campusPickupSpot": "Freshers Block Courtyard",
+    "seller": {
+      "id": "usr_msrit_02",
+      "name": "Rohit Das",
+      "collegeId": "msrit",
+      "collegeName": "MSRIT",
+      "branch": "CSE 7th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Aryabhatta Hostel"
+    },
+    "images": [
+      "/images/arduino.jpg"
+    ],
+    "quantity": 6,
+    "specs": {
+      "Board": "ATmega328P",
+      "Contents": "30+ sensors + breadboard",
+      "IDE": "Arduino IDE"
+    },
+    "tags": [
+      "arduino",
+      "iot",
+      "sensors",
+      "electronics"
+    ],
+    "postedAt": "6 hours ago"
+  },
+  {
+    "id": "list_028",
+    "title": "Lenovo ThinkPad T480 (16GB RAM, 512GB NVMe SSD, i5)",
+    "description": "Upgraded to 16GB RAM and 512GB SSD. Great for VS Code, Docker, and Linux. Battery lasts 7 hours, includes 65W Type-C charger.",
+    "price": 21550,
+    "originalPrice": 48000,
+    "category": "Electronics",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "msrit",
+    "collegeName": "Ramaiah Institute of Technology",
+    "campusPickupSpot": "Apex Block Canteen",
+    "seller": {
+      "id": "usr_msrit_03",
+      "name": "Shalini K.",
+      "collegeId": "msrit",
+      "collegeName": "MSRIT",
+      "branch": "ECE 6th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Freshers Block Hostel"
+    },
+    "images": [
+      "/images/thinkpad.jpg",
+      "/images/macbook.jpg"
+    ],
+    "quantity": 1,
+    "specs": {
+      "RAM": "16GB DDR4",
+      "Storage": "512GB NVMe SSD",
+      "CPU": "Intel Core i5-8350U"
+    },
+    "tags": [
+      "laptop",
+      "thinkpad",
+      "coding",
+      "linux"
+    ],
+    "postedAt": "4 hours ago"
+  },
+  {
+    "id": "list_029",
+    "title": "Apple MacBook Air M1 (8GB RAM, 256GB SSD) - Space Grey",
+    "description": "Battery health 89%, zero scratches on screen. Used for CS assignments and web dev. Includes original 30W charger.",
+    "price": 43050,
+    "originalPrice": 79900,
+    "category": "Electronics",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "msrit",
+    "collegeName": "Ramaiah Institute of Technology",
+    "campusPickupSpot": "Gate 4 (Gymkhana)",
+    "seller": {
+      "id": "usr_msrit_04",
+      "name": "Varun Bhat",
+      "collegeId": "msrit",
+      "collegeName": "MSRIT",
+      "branch": "ISE 5th Sem",
+      "isVerified": true,
+      "hostelOrArea": "BEL Road"
+    },
+    "images": [
+      "/images/macbook.jpg"
+    ],
+    "quantity": 1,
+    "specs": {
+      "Chip": "Apple M1",
+      "RAM": "8GB Unified",
+      "Storage": "256GB SSD"
+    },
+    "tags": [
+      "macbook",
+      "apple",
+      "m1",
+      "laptop"
+    ],
+    "postedAt": "8 hours ago"
+  },
+  {
+    "id": "list_030",
+    "title": "Engineering Graphics Mini Drafter + Drawing Sheet Container",
+    "description": "Steel-arm mini drafter with clamp, scale, and waterproof expandable sheet holder. Ready for CAED/EG practicals.",
+    "price": 420,
+    "originalPrice": 1100,
+    "category": "Lab & Drafting",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "msrit",
+    "collegeName": "Ramaiah Institute of Technology",
+    "campusPickupSpot": "Freshers Block Courtyard",
+    "seller": {
+      "id": "usr_msrit_05",
+      "name": "Aditi Menon",
+      "collegeId": "msrit",
+      "collegeName": "MSRIT",
+      "branch": "EEE 3rd Sem",
+      "isVerified": true,
+      "hostelOrArea": "MSRIT Girls Hostel"
+    },
+    "images": [
+      "/images/labcoat.jpg",
+      "/images/textbook.jpg"
+    ],
+    "quantity": 5,
+    "specs": {
+      "Type": "Steel Arm Drafter",
+      "Holder": "Waterproof Tube",
+      "Condition": "Smooth clamp"
+    },
+    "tags": [
+      "drafter",
+      "caed",
+      "drawing",
+      "lab"
+    ],
+    "postedAt": "12 hours ago"
+  },
+  {
+    "id": "list_031",
+    "title": "Casio fx-991CW ClassWiz Scientific Calculator",
+    "description": "Used for 2 semesters in Engineering Maths & Signals. Mint condition with slip-on hard case and full battery.",
+    "price": 980,
+    "originalPrice": 1595,
+    "category": "Electronics",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "pes",
+    "collegeName": "PES University",
+    "campusPickupSpot": "Main Block Lobby",
+    "seller": {
+      "id": "usr_pes_01",
+      "name": "Siddharth M.",
+      "collegeId": "pes",
+      "collegeName": "PES",
+      "branch": "AIML 6th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Banashankari"
+    },
+    "images": [
+      "/images/casio.jpg",
+      "/images/textbook.jpg"
+    ],
+    "quantity": 5,
+    "specs": {
+      "Model": "fx-991CW ClassWiz",
+      "Functions": "540+ functions",
+      "Power": "Solar + Battery"
+    },
+    "tags": [
+      "calculator",
+      "casio",
+      "maths",
+      "exam-approved"
+    ],
+    "postedAt": "2 hours ago"
+  },
+  {
+    "id": "list_032",
+    "title": "Hero Sprint Pro 26T 21-Speed Gear Bicycle with Lock",
+    "description": "Smooth Shimano 3x7 gear shifting. Great for commuting between hostel, main gate, and lab blocks. Includes cable lock and bell.",
+    "price": 3830,
+    "originalPrice": 9499,
+    "category": "Cycles & Commute",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "pes",
+    "collegeName": "PES University",
+    "campusPickupSpot": "Library Steps",
+    "seller": {
+      "id": "usr_pes_02",
+      "name": "Meghana P.",
+      "collegeId": "pes",
+      "collegeName": "PES",
+      "branch": "CSE 4th Sem",
+      "isVerified": true,
+      "hostelOrArea": "PES Boys/Girls Hostel"
+    },
+    "images": [
+      "/images/bicycle.jpg"
+    ],
+    "quantity": 1,
+    "specs": {
+      "Gears": "21 Speed Shimano",
+      "Brakes": "Front & Rear Disc",
+      "Frame": "Alloy Steel 18\""
+    },
+    "tags": [
+      "cycle",
+      "bicycle",
+      "gear cycle",
+      "commute"
+    ],
+    "postedAt": "5 hours ago"
+  },
+  {
+    "id": "list_033",
+    "title": "Higher Engineering Mathematics by B.S. Grewal (44th Ed)",
+    "description": "Clean pages, no highlights or pen marks. Tight binding. Essential for M1, M2, and M3 exams.",
+    "price": 380,
+    "originalPrice": 850,
+    "category": "Textbooks",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "pes",
+    "collegeName": "PES University",
+    "campusPickupSpot": "GJBC 13th Floor Cafeteria",
+    "seller": {
+      "id": "usr_pes_03",
+      "name": "Pranav Rao",
+      "collegeId": "pes",
+      "collegeName": "PES",
+      "branch": "ECE 5th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Hosakerehalli"
+    },
+    "images": [
+      "/images/textbook.jpg"
+    ],
+    "quantity": 8,
+    "specs": {
+      "Author": "Dr. B.S. Grewal",
+      "Edition": "44th Edition",
+      "Publisher": "Khanna Publishers"
+    },
+    "tags": [
+      "vtu",
+      "maths",
+      "grewal",
+      "textbook"
+    ],
+    "postedAt": "1 day ago"
+  },
+  {
+    "id": "list_034",
+    "title": "Sleepwell 4-Inch Single Bed Hostel Foam Mattress",
+    "description": "Standard hostel cot size (72x36 inches) with zip-washable cover. Used for 1 year, clean and firm.",
+    "price": 1230,
+    "originalPrice": 3800,
+    "category": "Hostel Essentials",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "pes",
+    "collegeName": "PES University",
+    "campusPickupSpot": "Main Block Lobby",
+    "seller": {
+      "id": "usr_pes_04",
+      "name": "Tanvi Joshi",
+      "collegeId": "pes",
+      "collegeName": "PES",
+      "branch": "BBA 3rd Sem",
+      "isVerified": true,
+      "hostelOrArea": "RR Nagar"
+    },
+    "images": [
+      "/images/mattress.jpg"
+    ],
+    "quantity": 3,
+    "specs": {
+      "Dimensions": "72 x 36 x 4 in",
+      "Material": "High Resilience Foam",
+      "Cover": "Washable zip cover"
+    },
+    "tags": [
+      "mattress",
+      "hostel",
+      "bedding"
+    ],
+    "postedAt": "1 day ago"
+  },
+  {
+    "id": "list_035",
+    "title": "Sony WH-1000XM4 Wireless Noise Cancelling Headphones",
+    "description": "Great for studying in noisy hostel mess or library. 30hr battery life, comes with hard carry case and aux cable.",
+    "price": 13530,
+    "originalPrice": 24990,
+    "category": "Audio & Gadgets",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "pes",
+    "collegeName": "PES University",
+    "campusPickupSpot": "Library Steps",
+    "seller": {
+      "id": "usr_pes_05",
+      "name": "Arjun Verma",
+      "collegeId": "pes",
+      "collegeName": "PES",
+      "branch": "CSE 8th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Girinagar"
+    },
+    "images": [
+      "/images/headphones.jpg"
+    ],
+    "quantity": 2,
+    "specs": {
+      "ANC": "Dual Noise Sensor",
+      "Battery": "Up to 30 Hours",
+      "Multipoint": "2 devices"
+    },
+    "tags": [
+      "headphones",
+      "sony",
+      "anc",
+      "audio"
+    ],
+    "postedAt": "3 hours ago"
+  },
+  {
+    "id": "list_036",
+    "title": "Pure Cotton Lab Coat (Size L) + Safety Goggles",
+    "description": "Thick white 100% cotton lab coat for Chemistry and Workshop labs. Freshly laundered, includes UV safety goggles.",
+    "price": 250,
+    "originalPrice": 650,
+    "category": "Lab & Drafting",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "pes",
+    "collegeName": "PES University",
+    "campusPickupSpot": "GJBC 13th Floor Cafeteria",
+    "seller": {
+      "id": "usr_pes_01",
+      "name": "Siddharth M.",
+      "collegeId": "pes",
+      "collegeName": "PES",
+      "branch": "AIML 6th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Banashankari"
+    },
+    "images": [
+      "/images/labcoat.jpg"
+    ],
+    "quantity": 10,
+    "specs": {
+      "Size": "Large (38-40)",
+      "Material": "100% Cotton",
+      "Includes": "Safety goggles"
+    },
+    "tags": [
+      "lab coat",
+      "chemistry",
+      "goggles",
+      "first year"
+    ],
+    "postedAt": "2 days ago"
+  },
+  {
+    "id": "list_037",
+    "title": "Arduino Uno R3 Ultimate Starter Kit (30+ Sensors)",
+    "description": "Complete kit for IoT and Embedded Systems lab. Includes Arduino Uno board, ultrasonic sensor, servo, 16x2 LCD, breadboard, and jumpers.",
+    "price": 1130,
+    "originalPrice": 2450,
+    "category": "Electronics",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "pes",
+    "collegeName": "PES University",
+    "campusPickupSpot": "Main Block Lobby",
+    "seller": {
+      "id": "usr_pes_02",
+      "name": "Meghana P.",
+      "collegeId": "pes",
+      "collegeName": "PES",
+      "branch": "CSE 4th Sem",
+      "isVerified": true,
+      "hostelOrArea": "PES Boys/Girls Hostel"
+    },
+    "images": [
+      "/images/arduino.jpg"
+    ],
+    "quantity": 6,
+    "specs": {
+      "Board": "ATmega328P",
+      "Contents": "30+ sensors + breadboard",
+      "IDE": "Arduino IDE"
+    },
+    "tags": [
+      "arduino",
+      "iot",
+      "sensors",
+      "electronics"
+    ],
+    "postedAt": "6 hours ago"
+  },
+  {
+    "id": "list_038",
+    "title": "Lenovo ThinkPad T480 (16GB RAM, 512GB NVMe SSD, i5)",
+    "description": "Upgraded to 16GB RAM and 512GB SSD. Great for VS Code, Docker, and Linux. Battery lasts 7 hours, includes 65W Type-C charger.",
+    "price": 21530,
+    "originalPrice": 48000,
+    "category": "Electronics",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "pes",
+    "collegeName": "PES University",
+    "campusPickupSpot": "Library Steps",
+    "seller": {
+      "id": "usr_pes_03",
+      "name": "Pranav Rao",
+      "collegeId": "pes",
+      "collegeName": "PES",
+      "branch": "ECE 5th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Hosakerehalli"
+    },
+    "images": [
+      "/images/thinkpad.jpg",
+      "/images/macbook.jpg"
+    ],
+    "quantity": 1,
+    "specs": {
+      "RAM": "16GB DDR4",
+      "Storage": "512GB NVMe SSD",
+      "CPU": "Intel Core i5-8350U"
+    },
+    "tags": [
+      "laptop",
+      "thinkpad",
+      "coding",
+      "linux"
+    ],
+    "postedAt": "4 hours ago"
+  },
+  {
+    "id": "list_039",
+    "title": "Apple MacBook Air M1 (8GB RAM, 256GB SSD) - Space Grey",
+    "description": "Battery health 89%, zero scratches on screen. Used for CS assignments and web dev. Includes original 30W charger.",
+    "price": 43030,
+    "originalPrice": 79900,
+    "category": "Electronics",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "pes",
+    "collegeName": "PES University",
+    "campusPickupSpot": "GJBC 13th Floor Cafeteria",
+    "seller": {
+      "id": "usr_pes_04",
+      "name": "Tanvi Joshi",
+      "collegeId": "pes",
+      "collegeName": "PES",
+      "branch": "BBA 3rd Sem",
+      "isVerified": true,
+      "hostelOrArea": "RR Nagar"
+    },
+    "images": [
+      "/images/macbook.jpg"
+    ],
+    "quantity": 1,
+    "specs": {
+      "Chip": "Apple M1",
+      "RAM": "8GB Unified",
+      "Storage": "256GB SSD"
+    },
+    "tags": [
+      "macbook",
+      "apple",
+      "m1",
+      "laptop"
+    ],
+    "postedAt": "8 hours ago"
+  },
+  {
+    "id": "list_040",
+    "title": "Engineering Graphics Mini Drafter + Drawing Sheet Container",
+    "description": "Steel-arm mini drafter with clamp, scale, and waterproof expandable sheet holder. Ready for CAED/EG practicals.",
+    "price": 420,
+    "originalPrice": 1100,
+    "category": "Lab & Drafting",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "pes",
+    "collegeName": "PES University",
+    "campusPickupSpot": "Main Block Lobby",
+    "seller": {
+      "id": "usr_pes_05",
+      "name": "Arjun Verma",
+      "collegeId": "pes",
+      "collegeName": "PES",
+      "branch": "CSE 8th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Girinagar"
+    },
+    "images": [
+      "/images/labcoat.jpg",
+      "/images/textbook.jpg"
+    ],
+    "quantity": 5,
+    "specs": {
+      "Type": "Steel Arm Drafter",
+      "Holder": "Waterproof Tube",
+      "Condition": "Smooth clamp"
+    },
+    "tags": [
+      "drafter",
+      "caed",
+      "drawing",
+      "lab"
+    ],
+    "postedAt": "12 hours ago"
+  },
+  {
+    "id": "list_041",
+    "title": "Casio fx-991CW ClassWiz Scientific Calculator",
+    "description": "Used for 2 semesters in Engineering Maths & Signals. Mint condition with slip-on hard case and full battery.",
+    "price": 990,
+    "originalPrice": 1595,
+    "category": "Electronics",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "uvce",
+    "collegeName": "University Visvesvaraya College of Engineering",
+    "campusPickupSpot": "Main Gate",
+    "seller": {
+      "id": "usr_uvce_01",
+      "name": "Basavaraj Hiremath",
+      "collegeId": "uvce",
+      "collegeName": "UVCE",
+      "branch": "Electrical 7th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Jnana Bharati Hostel"
+    },
+    "images": [
+      "/images/casio.jpg",
+      "/images/textbook.jpg"
+    ],
+    "quantity": 5,
+    "specs": {
+      "Model": "fx-991CW ClassWiz",
+      "Functions": "540+ functions",
+      "Power": "Solar + Battery"
+    },
+    "tags": [
+      "calculator",
+      "casio",
+      "maths",
+      "exam-approved"
+    ],
+    "postedAt": "2 hours ago"
+  },
+  {
+    "id": "list_042",
+    "title": "Hero Sprint Pro 26T 21-Speed Gear Bicycle with Lock",
+    "description": "Smooth Shimano 3x7 gear shifting. Great for commuting between hostel, main gate, and lab blocks. Includes cable lock and bell.",
+    "price": 3840,
+    "originalPrice": 9499,
+    "category": "Cycles & Commute",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "uvce",
+    "collegeName": "University Visvesvaraya College of Engineering",
+    "campusPickupSpot": "Library Lawn",
+    "seller": {
+      "id": "usr_uvce_02",
+      "name": "Sneha K.",
+      "collegeId": "uvce",
+      "collegeName": "UVCE",
+      "branch": "CSE 4th Sem",
+      "isVerified": true,
+      "hostelOrArea": "KR Circle Hostel"
+    },
+    "images": [
+      "/images/bicycle.jpg"
+    ],
+    "quantity": 1,
+    "specs": {
+      "Gears": "21 Speed Shimano",
+      "Brakes": "Front & Rear Disc",
+      "Frame": "Alloy Steel 18\""
+    },
+    "tags": [
+      "cycle",
+      "bicycle",
+      "gear cycle",
+      "commute"
+    ],
+    "postedAt": "5 hours ago"
+  },
+  {
+    "id": "list_043",
+    "title": "Higher Engineering Mathematics by B.S. Grewal (44th Ed)",
+    "description": "Clean pages, no highlights or pen marks. Tight binding. Essential for M1, M2, and M3 exams.",
+    "price": 380,
+    "originalPrice": 850,
+    "category": "Textbooks",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "uvce",
+    "collegeName": "University Visvesvaraya College of Engineering",
+    "campusPickupSpot": "KR Circle Heritage Portico",
+    "seller": {
+      "id": "usr_uvce_03",
+      "name": "Harish Babu",
+      "collegeId": "uvce",
+      "collegeName": "UVCE",
+      "branch": "Mechanical 6th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Malleshwaram"
+    },
+    "images": [
+      "/images/textbook.jpg"
+    ],
+    "quantity": 8,
+    "specs": {
+      "Author": "Dr. B.S. Grewal",
+      "Edition": "44th Edition",
+      "Publisher": "Khanna Publishers"
+    },
+    "tags": [
+      "vtu",
+      "maths",
+      "grewal",
+      "textbook"
+    ],
+    "postedAt": "1 day ago"
+  },
+  {
+    "id": "list_044",
+    "title": "Sleepwell 4-Inch Single Bed Hostel Foam Mattress",
+    "description": "Standard hostel cot size (72x36 inches) with zip-washable cover. Used for 1 year, clean and firm.",
+    "price": 1240,
+    "originalPrice": 3800,
+    "category": "Hostel Essentials",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "uvce",
+    "collegeName": "University Visvesvaraya College of Engineering",
+    "campusPickupSpot": "Main Gate",
+    "seller": {
+      "id": "usr_uvce_04",
+      "name": "Deepak Joshi",
+      "collegeId": "uvce",
+      "collegeName": "UVCE",
+      "branch": "Civil 5th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Rajajinagar"
+    },
+    "images": [
+      "/images/mattress.jpg"
+    ],
+    "quantity": 3,
+    "specs": {
+      "Dimensions": "72 x 36 x 4 in",
+      "Material": "High Resilience Foam",
+      "Cover": "Washable zip cover"
+    },
+    "tags": [
+      "mattress",
+      "hostel",
+      "bedding"
+    ],
+    "postedAt": "1 day ago"
+  },
+  {
+    "id": "list_045",
+    "title": "Sony WH-1000XM4 Wireless Noise Cancelling Headphones",
+    "description": "Great for studying in noisy hostel mess or library. 30hr battery life, comes with hard carry case and aux cable.",
+    "price": 13540,
+    "originalPrice": 24990,
+    "category": "Audio & Gadgets",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "uvce",
+    "collegeName": "University Visvesvaraya College of Engineering",
+    "campusPickupSpot": "Library Lawn",
+    "seller": {
+      "id": "usr_uvce_05",
+      "name": "Neha Murthy",
+      "collegeId": "uvce",
+      "collegeName": "UVCE",
+      "branch": "ISE 3rd Sem",
+      "isVerified": true,
+      "hostelOrArea": "Vijayanagar"
+    },
+    "images": [
+      "/images/headphones.jpg"
+    ],
+    "quantity": 2,
+    "specs": {
+      "ANC": "Dual Noise Sensor",
+      "Battery": "Up to 30 Hours",
+      "Multipoint": "2 devices"
+    },
+    "tags": [
+      "headphones",
+      "sony",
+      "anc",
+      "audio"
+    ],
+    "postedAt": "3 hours ago"
+  },
+  {
+    "id": "list_046",
+    "title": "Pure Cotton Lab Coat (Size L) + Safety Goggles",
+    "description": "Thick white 100% cotton lab coat for Chemistry and Workshop labs. Freshly laundered, includes UV safety goggles.",
+    "price": 250,
+    "originalPrice": 650,
+    "category": "Lab & Drafting",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "uvce",
+    "collegeName": "University Visvesvaraya College of Engineering",
+    "campusPickupSpot": "KR Circle Heritage Portico",
+    "seller": {
+      "id": "usr_uvce_01",
+      "name": "Basavaraj Hiremath",
+      "collegeId": "uvce",
+      "collegeName": "UVCE",
+      "branch": "Electrical 7th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Jnana Bharati Hostel"
+    },
+    "images": [
+      "/images/labcoat.jpg"
+    ],
+    "quantity": 10,
+    "specs": {
+      "Size": "Large (38-40)",
+      "Material": "100% Cotton",
+      "Includes": "Safety goggles"
+    },
+    "tags": [
+      "lab coat",
+      "chemistry",
+      "goggles",
+      "first year"
+    ],
+    "postedAt": "2 days ago"
+  },
+  {
+    "id": "list_047",
+    "title": "Arduino Uno R3 Ultimate Starter Kit (30+ Sensors)",
+    "description": "Complete kit for IoT and Embedded Systems lab. Includes Arduino Uno board, ultrasonic sensor, servo, 16x2 LCD, breadboard, and jumpers.",
+    "price": 1140,
+    "originalPrice": 2450,
+    "category": "Electronics",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "uvce",
+    "collegeName": "University Visvesvaraya College of Engineering",
+    "campusPickupSpot": "Main Gate",
+    "seller": {
+      "id": "usr_uvce_02",
+      "name": "Sneha K.",
+      "collegeId": "uvce",
+      "collegeName": "UVCE",
+      "branch": "CSE 4th Sem",
+      "isVerified": true,
+      "hostelOrArea": "KR Circle Hostel"
+    },
+    "images": [
+      "/images/arduino.jpg"
+    ],
+    "quantity": 6,
+    "specs": {
+      "Board": "ATmega328P",
+      "Contents": "30+ sensors + breadboard",
+      "IDE": "Arduino IDE"
+    },
+    "tags": [
+      "arduino",
+      "iot",
+      "sensors",
+      "electronics"
+    ],
+    "postedAt": "6 hours ago"
+  },
+  {
+    "id": "list_048",
+    "title": "Lenovo ThinkPad T480 (16GB RAM, 512GB NVMe SSD, i5)",
+    "description": "Upgraded to 16GB RAM and 512GB SSD. Great for VS Code, Docker, and Linux. Battery lasts 7 hours, includes 65W Type-C charger.",
+    "price": 21540,
+    "originalPrice": 48000,
+    "category": "Electronics",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "uvce",
+    "collegeName": "University Visvesvaraya College of Engineering",
+    "campusPickupSpot": "Library Lawn",
+    "seller": {
+      "id": "usr_uvce_03",
+      "name": "Harish Babu",
+      "collegeId": "uvce",
+      "collegeName": "UVCE",
+      "branch": "Mechanical 6th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Malleshwaram"
+    },
+    "images": [
+      "/images/thinkpad.jpg",
+      "/images/macbook.jpg"
+    ],
+    "quantity": 1,
+    "specs": {
+      "RAM": "16GB DDR4",
+      "Storage": "512GB NVMe SSD",
+      "CPU": "Intel Core i5-8350U"
+    },
+    "tags": [
+      "laptop",
+      "thinkpad",
+      "coding",
+      "linux"
+    ],
+    "postedAt": "4 hours ago"
+  },
+  {
+    "id": "list_049",
+    "title": "Apple MacBook Air M1 (8GB RAM, 256GB SSD) - Space Grey",
+    "description": "Battery health 89%, zero scratches on screen. Used for CS assignments and web dev. Includes original 30W charger.",
+    "price": 43040,
+    "originalPrice": 79900,
+    "category": "Electronics",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "uvce",
+    "collegeName": "University Visvesvaraya College of Engineering",
+    "campusPickupSpot": "KR Circle Heritage Portico",
+    "seller": {
+      "id": "usr_uvce_04",
+      "name": "Deepak Joshi",
+      "collegeId": "uvce",
+      "collegeName": "UVCE",
+      "branch": "Civil 5th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Rajajinagar"
+    },
+    "images": [
+      "/images/macbook.jpg"
+    ],
+    "quantity": 1,
+    "specs": {
+      "Chip": "Apple M1",
+      "RAM": "8GB Unified",
+      "Storage": "256GB SSD"
+    },
+    "tags": [
+      "macbook",
+      "apple",
+      "m1",
+      "laptop"
+    ],
+    "postedAt": "8 hours ago"
+  },
+  {
+    "id": "list_050",
+    "title": "Engineering Graphics Mini Drafter + Drawing Sheet Container",
+    "description": "Steel-arm mini drafter with clamp, scale, and waterproof expandable sheet holder. Ready for CAED/EG practicals.",
+    "price": 420,
+    "originalPrice": 1100,
+    "category": "Lab & Drafting",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "uvce",
+    "collegeName": "University Visvesvaraya College of Engineering",
+    "campusPickupSpot": "Main Gate",
+    "seller": {
+      "id": "usr_uvce_05",
+      "name": "Neha Murthy",
+      "collegeId": "uvce",
+      "collegeName": "UVCE",
+      "branch": "ISE 3rd Sem",
+      "isVerified": true,
+      "hostelOrArea": "Vijayanagar"
+    },
+    "images": [
+      "/images/labcoat.jpg",
+      "/images/textbook.jpg"
+    ],
+    "quantity": 5,
+    "specs": {
+      "Type": "Steel Arm Drafter",
+      "Holder": "Waterproof Tube",
+      "Condition": "Smooth clamp"
+    },
+    "tags": [
+      "drafter",
+      "caed",
+      "drawing",
+      "lab"
+    ],
+    "postedAt": "12 hours ago"
+  },
+  {
+    "id": "list_051",
+    "title": "Casio fx-991CW ClassWiz Scientific Calculator",
+    "description": "Used for 2 semesters in Engineering Maths & Signals. Mint condition with slip-on hard case and full battery.",
+    "price": 990,
+    "originalPrice": 1595,
+    "category": "Electronics",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "nitk",
+    "collegeName": "NITK Surathkal",
+    "campusPickupSpot": "Main Gate",
+    "seller": {
+      "id": "usr_nitk_01",
+      "name": "Gautam Krishna",
+      "collegeId": "nitk",
+      "collegeName": "NITK",
+      "branch": "Mechanical 6th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Hostel Block 7"
+    },
+    "images": [
+      "/images/casio.jpg",
+      "/images/textbook.jpg"
+    ],
+    "quantity": 5,
+    "specs": {
+      "Model": "fx-991CW ClassWiz",
+      "Functions": "540+ functions",
+      "Power": "Solar + Battery"
+    },
+    "tags": [
+      "calculator",
+      "casio",
+      "maths",
+      "exam-approved"
+    ],
+    "postedAt": "2 hours ago"
+  },
+  {
+    "id": "list_052",
+    "title": "Hero Sprint Pro 26T 21-Speed Gear Bicycle with Lock",
+    "description": "Smooth Shimano 3x7 gear shifting. Great for commuting between hostel, main gate, and lab blocks. Includes cable lock and bell.",
+    "price": 3840,
+    "originalPrice": 9499,
+    "category": "Cycles & Commute",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "nitk",
+    "collegeName": "NITK Surathkal",
+    "campusPickupSpot": "Students Activity Centre",
+    "seller": {
+      "id": "usr_nitk_02",
+      "name": "Vikram Shenoy",
+      "collegeId": "nitk",
+      "collegeName": "NITK",
+      "branch": "CSE 7th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Mega Tower 1"
+    },
+    "images": [
+      "/images/bicycle.jpg"
+    ],
+    "quantity": 1,
+    "specs": {
+      "Gears": "21 Speed Shimano",
+      "Brakes": "Front & Rear Disc",
+      "Frame": "Alloy Steel 18\""
+    },
+    "tags": [
+      "cycle",
+      "bicycle",
+      "gear cycle",
+      "commute"
+    ],
+    "postedAt": "5 hours ago"
+  },
+  {
+    "id": "list_053",
+    "title": "Higher Engineering Mathematics by B.S. Grewal (44th Ed)",
+    "description": "Clean pages, no highlights or pen marks. Tight binding. Essential for M1, M2, and M3 exams.",
+    "price": 380,
+    "originalPrice": 850,
+    "category": "Textbooks",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "nitk",
+    "collegeName": "NITK Surathkal",
+    "campusPickupSpot": "Red Square / Main Admin Lawn",
+    "seller": {
+      "id": "usr_nitk_03",
+      "name": "Aishwarya Kamath",
+      "collegeId": "nitk",
+      "collegeName": "NITK",
+      "branch": "ECE 5th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Girls Hostel Block 3"
+    },
+    "images": [
+      "/images/textbook.jpg"
+    ],
+    "quantity": 8,
+    "specs": {
+      "Author": "Dr. B.S. Grewal",
+      "Edition": "44th Edition",
+      "Publisher": "Khanna Publishers"
+    },
+    "tags": [
+      "vtu",
+      "maths",
+      "grewal",
+      "textbook"
+    ],
+    "postedAt": "1 day ago"
+  },
+  {
+    "id": "list_054",
+    "title": "Sleepwell 4-Inch Single Bed Hostel Foam Mattress",
+    "description": "Standard hostel cot size (72x36 inches) with zip-washable cover. Used for 1 year, clean and firm.",
+    "price": 1240,
+    "originalPrice": 3800,
+    "category": "Hostel Essentials",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "nitk",
+    "collegeName": "NITK Surathkal",
+    "campusPickupSpot": "Main Gate",
+    "seller": {
+      "id": "usr_nitk_04",
+      "name": "Suhas Pai",
+      "collegeId": "nitk",
+      "collegeName": "NITK",
+      "branch": "IT 4th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Hostel Block 5"
+    },
+    "images": [
+      "/images/mattress.jpg"
+    ],
+    "quantity": 3,
+    "specs": {
+      "Dimensions": "72 x 36 x 4 in",
+      "Material": "High Resilience Foam",
+      "Cover": "Washable zip cover"
+    },
+    "tags": [
+      "mattress",
+      "hostel",
+      "bedding"
+    ],
+    "postedAt": "1 day ago"
+  },
+  {
+    "id": "list_055",
+    "title": "Sony WH-1000XM4 Wireless Noise Cancelling Headphones",
+    "description": "Great for studying in noisy hostel mess or library. 30hr battery life, comes with hard carry case and aux cable.",
+    "price": 13540,
+    "originalPrice": 24990,
+    "category": "Audio & Gadgets",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "nitk",
+    "collegeName": "NITK Surathkal",
+    "campusPickupSpot": "Students Activity Centre",
+    "seller": {
+      "id": "usr_nitk_05",
+      "name": "Rhea D'Souza",
+      "collegeId": "nitk",
+      "collegeName": "NITK",
+      "branch": "Chemical 8th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Girls Hostel Block 2"
+    },
+    "images": [
+      "/images/headphones.jpg"
+    ],
+    "quantity": 2,
+    "specs": {
+      "ANC": "Dual Noise Sensor",
+      "Battery": "Up to 30 Hours",
+      "Multipoint": "2 devices"
+    },
+    "tags": [
+      "headphones",
+      "sony",
+      "anc",
+      "audio"
+    ],
+    "postedAt": "3 hours ago"
+  },
+  {
+    "id": "list_056",
+    "title": "Pure Cotton Lab Coat (Size L) + Safety Goggles",
+    "description": "Thick white 100% cotton lab coat for Chemistry and Workshop labs. Freshly laundered, includes UV safety goggles.",
+    "price": 250,
+    "originalPrice": 650,
+    "category": "Lab & Drafting",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "nitk",
+    "collegeName": "NITK Surathkal",
+    "campusPickupSpot": "Red Square / Main Admin Lawn",
+    "seller": {
+      "id": "usr_nitk_01",
+      "name": "Gautam Krishna",
+      "collegeId": "nitk",
+      "collegeName": "NITK",
+      "branch": "Mechanical 6th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Hostel Block 7"
+    },
+    "images": [
+      "/images/labcoat.jpg"
+    ],
+    "quantity": 10,
+    "specs": {
+      "Size": "Large (38-40)",
+      "Material": "100% Cotton",
+      "Includes": "Safety goggles"
+    },
+    "tags": [
+      "lab coat",
+      "chemistry",
+      "goggles",
+      "first year"
+    ],
+    "postedAt": "2 days ago"
+  },
+  {
+    "id": "list_057",
+    "title": "Arduino Uno R3 Ultimate Starter Kit (30+ Sensors)",
+    "description": "Complete kit for IoT and Embedded Systems lab. Includes Arduino Uno board, ultrasonic sensor, servo, 16x2 LCD, breadboard, and jumpers.",
+    "price": 1140,
+    "originalPrice": 2450,
+    "category": "Electronics",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "nitk",
+    "collegeName": "NITK Surathkal",
+    "campusPickupSpot": "Main Gate",
+    "seller": {
+      "id": "usr_nitk_02",
+      "name": "Vikram Shenoy",
+      "collegeId": "nitk",
+      "collegeName": "NITK",
+      "branch": "CSE 7th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Mega Tower 1"
+    },
+    "images": [
+      "/images/arduino.jpg"
+    ],
+    "quantity": 6,
+    "specs": {
+      "Board": "ATmega328P",
+      "Contents": "30+ sensors + breadboard",
+      "IDE": "Arduino IDE"
+    },
+    "tags": [
+      "arduino",
+      "iot",
+      "sensors",
+      "electronics"
+    ],
+    "postedAt": "6 hours ago"
+  },
+  {
+    "id": "list_058",
+    "title": "Lenovo ThinkPad T480 (16GB RAM, 512GB NVMe SSD, i5)",
+    "description": "Upgraded to 16GB RAM and 512GB SSD. Great for VS Code, Docker, and Linux. Battery lasts 7 hours, includes 65W Type-C charger.",
+    "price": 21540,
+    "originalPrice": 48000,
+    "category": "Electronics",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "nitk",
+    "collegeName": "NITK Surathkal",
+    "campusPickupSpot": "Students Activity Centre",
+    "seller": {
+      "id": "usr_nitk_03",
+      "name": "Aishwarya Kamath",
+      "collegeId": "nitk",
+      "collegeName": "NITK",
+      "branch": "ECE 5th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Girls Hostel Block 3"
+    },
+    "images": [
+      "/images/thinkpad.jpg",
+      "/images/macbook.jpg"
+    ],
+    "quantity": 1,
+    "specs": {
+      "RAM": "16GB DDR4",
+      "Storage": "512GB NVMe SSD",
+      "CPU": "Intel Core i5-8350U"
+    },
+    "tags": [
+      "laptop",
+      "thinkpad",
+      "coding",
+      "linux"
+    ],
+    "postedAt": "4 hours ago"
+  },
+  {
+    "id": "list_059",
+    "title": "Apple MacBook Air M1 (8GB RAM, 256GB SSD) - Space Grey",
+    "description": "Battery health 89%, zero scratches on screen. Used for CS assignments and web dev. Includes original 30W charger.",
+    "price": 43040,
+    "originalPrice": 79900,
+    "category": "Electronics",
+    "condition": "Like New",
+    "status": "Available",
+    "collegeId": "nitk",
+    "collegeName": "NITK Surathkal",
+    "campusPickupSpot": "Red Square / Main Admin Lawn",
+    "seller": {
+      "id": "usr_nitk_04",
+      "name": "Suhas Pai",
+      "collegeId": "nitk",
+      "collegeName": "NITK",
+      "branch": "IT 4th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Hostel Block 5"
+    },
+    "images": [
+      "/images/macbook.jpg"
+    ],
+    "quantity": 1,
+    "specs": {
+      "Chip": "Apple M1",
+      "RAM": "8GB Unified",
+      "Storage": "256GB SSD"
+    },
+    "tags": [
+      "macbook",
+      "apple",
+      "m1",
+      "laptop"
+    ],
+    "postedAt": "8 hours ago"
+  },
+  {
+    "id": "list_060",
+    "title": "Engineering Graphics Mini Drafter + Drawing Sheet Container",
+    "description": "Steel-arm mini drafter with clamp, scale, and waterproof expandable sheet holder. Ready for CAED/EG practicals.",
+    "price": 420,
+    "originalPrice": 1100,
+    "category": "Lab & Drafting",
+    "condition": "Good",
+    "status": "Available",
+    "collegeId": "nitk",
+    "collegeName": "NITK Surathkal",
+    "campusPickupSpot": "Main Gate",
+    "seller": {
+      "id": "usr_nitk_05",
+      "name": "Rhea D'Souza",
+      "collegeId": "nitk",
+      "collegeName": "NITK",
+      "branch": "Chemical 8th Sem",
+      "isVerified": true,
+      "hostelOrArea": "Girls Hostel Block 2"
+    },
+    "images": [
+      "/images/labcoat.jpg",
+      "/images/textbook.jpg"
+    ],
+    "quantity": 5,
+    "specs": {
+      "Type": "Steel Arm Drafter",
+      "Holder": "Waterproof Tube",
+      "Condition": "Smooth clamp"
+    },
+    "tags": [
+      "drafter",
+      "caed",
+      "drawing",
+      "lab"
+    ],
+    "postedAt": "12 hours ago"
+  }
+]

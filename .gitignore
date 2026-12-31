@@ -1,0 +1,36 @@
+# Dependencies, build output, and test artifacts
+node_modules/
+dist/
+.vite/
+.cache/
+coverage/
+*.tsbuildinfo
+*.log
+
+# Local credentials and environment settings
+.env
+.env.*
+!.env.example
+.envrc
+*.key
+*.pem
+*.p12
+*.pfx
+service-account*.json
+
+# Private project data and generated uploads
+/work/
+/floci-data/
+/campusmart-backup*.sql
+/campusmart-backup*.sql.*
+/server/uploads/*
+!/server/uploads/.gitkeep
+
+# Local editor and operating system files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+[Dd]esktop.ini
