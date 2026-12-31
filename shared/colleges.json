@@ -1,0 +1,71 @@
+[
+  {
+    "id": "bmsce",
+    "name": "BMS College of Engineering",
+    "shortName": "BMSCE",
+    "city": "Bengaluru",
+    "campusSpots": [
+      "Main Canteen Ground Floor",
+      "Bull Temple Road Gate",
+      "Platinum Block Foyer"
+    ]
+  },
+  {
+    "id": "rvce",
+    "name": "RV College of Engineering",
+    "shortName": "RVCE",
+    "city": "Bengaluru",
+    "campusSpots": [
+      "Cauvery Hostel Gate 2",
+      "Near Food Court & Canteen",
+      "Mechanical Dept Portico",
+      "Central Library Lawns",
+      "Main Gate / Mysore Road Arch",
+      "Sports Complex Pavillion"
+    ]
+  },
+  {
+    "id": "msrit",
+    "name": "Ramaiah Institute of Technology",
+    "shortName": "MSRIT",
+    "city": "Bengaluru",
+    "campusSpots": [
+      "Freshers Block Courtyard",
+      "Apex Block Canteen",
+      "Gate 4 (Gymkhana)"
+    ]
+  },
+  {
+    "id": "pes",
+    "name": "PES University",
+    "shortName": "PES",
+    "city": "Bengaluru",
+    "campusSpots": [
+      "Main Block Lobby",
+      "Library Steps",
+      "GJBC 13th Floor Cafeteria"
+    ]
+  },
+  {
+    "id": "uvce",
+    "name": "University Visvesvaraya College of Engineering",
+    "shortName": "UVCE",
+    "city": "Bengaluru",
+    "campusSpots": [
+      "Main Gate",
+      "Library Lawn",
+      "KR Circle Heritage Portico"
+    ]
+  },
+  {
+    "id": "nitk",
+    "name": "NITK Surathkal",
+    "shortName": "NITK",
+    "city": "Surathkal",
+    "campusSpots": [
+      "Main Gate",
+      "Students Activity Centre",
+      "Red Square / Main Admin Lawn"
+    ]
+  }
+]
